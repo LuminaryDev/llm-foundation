@@ -53,7 +53,6 @@ models/
 *.sqlite3
 
 # VS Code
-.vscode/
 
 # MacOS
 .DS_Store
@@ -70,5 +69,6 @@ test-results/
 
 # Ignore local config
 *.env
-.env.*
 # End Generation Here
+config.bat
+node_modules
